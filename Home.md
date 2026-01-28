@@ -5,12 +5,12 @@
 ### 1. What is EMP 
 EMP is a self-hostable employee max protal that records work, time, attendance, and responsibilities in one structured platform, focusing on operational clarity over automation or surveillance.
 
-### Why EMP?
+### 2.Why EMP?
 * **Effortless Execution:** Reduces manual labor by streamlining repetitive workflows.
 * **System-Driven Accountability:** Enforces performance and ownership through the platform, eliminating the need for constant micromanagement.
 * **Scalable Outcomes:** Focuses on clear, measurable results that allow the business to grow without increasing operational complexity.
 
-### 2. Why EMP Exists
+### 3. Why EMP Exists
 Explain:
 - Common organizational challenges (manual processes, siloed systems, lack of visibility)
 - Limitations of traditional HR / management tools
@@ -18,7 +18,7 @@ Explain:
 - Business value and operational impact
 
 
-### 3. Core Principles of EMP
+### 4. Core Principles of EMP
 Describe EMP’s guiding philosophy, such as:
 - Clarity before complexity
 - Process-driven design
@@ -28,7 +28,7 @@ Describe EMP’s guiding philosophy, such as:
 - Security by default
 
 
-### 4. Target Audience
+### 5. Target Audience
 Clearly define who EMP is built for:
 - Employees
 - HR Teams
@@ -39,7 +39,7 @@ Clearly define who EMP is built for:
 
 ### 🔗 Quick Links to Key Pages
 
-> **Navigation:** Tap any link below to jump to the full page.
+> Tap any link below to jump to the full page.
 >
 > * [[Core Philosophy & WHY](Core-Philosophy)
 > * [[Getting Started](Getting-Started)
@@ -60,5 +60,5 @@ Add an optional section describing:
 - Suggested diagrams or flow visuals (text description only)
 - Icons or section dividers (descriptive, not actual images)
 
-This section should remain optional and informational.
+
 
