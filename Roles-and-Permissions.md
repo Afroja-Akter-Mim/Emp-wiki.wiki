@@ -32,7 +32,7 @@ Roles define what users can access and do within EMP. Proper role management ens
 
 ---
 
-## <details><summary>Permission Structure (High-Level)</summary>
+## <details><summary>Permission Structure </summary>
 
 | Module / Area | Employee | Manager | Admin |
 |---------------|---------|---------|-------|
