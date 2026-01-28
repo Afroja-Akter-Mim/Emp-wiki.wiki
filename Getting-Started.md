@@ -3,10 +3,9 @@
 This guide helps **new users, managers, and admins** quickly start using EMP. It covers **login, dashboard navigation, task management, notifications, and admin setup** for smooth operations.
 
 ---
+ # <details><summary>1️⃣ For Users – Step by Step</summary>
 
-## <details><summary>1️⃣ For Users – Step by Step</summary>
-
-### 1.1 Logging In
+### 1.1 Log In
 - Go to the EMP portal URL.  
 - Enter your username/email and password.  
 - Click **“Reset Password”** if you forget your credentials.  
