@@ -56,14 +56,14 @@ Explain how each group benefits from EMP.
 
 > **Navigation:** Tap any link below to jump to the full page.
 >
-> * [[Core Philosophy & WHY](https://chatgpt.com/c/Core-Philosophy)](Core-Philosophy)
-> * [[Getting Started](https://chatgpt.com/c/Getting-Started)](Getting-Started)
-> * [[Features](https://chatgpt.com/c/Features)](Features)
-> * [[Roles & Permissions](https://chatgpt.com/c/Roles-and-Permissions)](Roles-and-Permissions)
-> * [[System Architecture & Developer Guide](https://chatgpt.com/c/System-Architecture)](System-Architecture)
-> * [[Open Source vs EMP Cloud](https://chatgpt.com/c/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
-> * [[FAQ & Troubleshooting](https://chatgpt.com/c/FAQ)](FAQ)
-> * [[Contact / Contribution Guide](https://chatgpt.com/c/Contact)](Contact)
+> * [[Core Philosophy & WHY](Core-Philosophy)
+> * [[Getting Started](Getting-Started)
+> * [[Features](Features)
+> * [[Roles & Permissions](Roles-and-Permissions)
+> * [[System Architecture & Developer Guide](System-Architecture)
+> * [[Open Source vs EMP Cloud](Open-Source-vs-EMP-Cloud)
+> * [[FAQ & Troubleshooting](FAQ)
+> * [[Contact / Contribution Guide](Contact)
 
 ---
 
