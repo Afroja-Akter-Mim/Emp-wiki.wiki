@@ -5,7 +5,7 @@
 ### 1. What is EMP 
 EMP is a self-hostable employee max protal that records work, time, attendance, and responsibilities in one structured platform, focusing on operational clarity over automation or surveillance.
 
-### 2.Why EMP?
+### 2.Why EMP
 * **Effortless Execution:** Reduces manual labor by streamlining repetitive workflows.
 * **System-Driven Accountability:** Enforces performance and ownership through the platform, eliminating the need for constant micromanagement.
 * **Scalable Outcomes:** Focuses on clear, measurable results that allow the business to grow without increasing operational complexity.
