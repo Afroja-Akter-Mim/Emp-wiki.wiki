@@ -1,31 +1,14 @@
-You are a senior technical documentation writer and product architect.
 
-Create the HOME / OVERVIEW page for a GitHub Wiki titled:
+**Employee Max Protal**
+# 
+Overview
+### 1. What is EMP 
+EMP is a self-hostable employee max protal that records work, time, attendance, and responsibilities in one structured platform, focusing on operational clarity over automation or surveillance.
 
-"EMP – Enterprise Management Platform"
-
-The page must be structured, concise, and professional, following the style and clarity of modern enterprise technical wikis (similar to Agent Voice Response (AVR) Wiki).
-
----
-
-## Page Purpose
-This page is the entry point of the EMP Wiki.
-It should help readers quickly understand:
-- What EMP is
-- Why it exists
-- Its core principles
-- Who it is for
-- Where to go next
-
----
-
-## Required Sections (Mandatory Order)
-
-### 1. EMP – Enterprise Management Platform (Overview)
-- Brief definition of EMP
-- What kind of platform it is (enterprise, internal, operational)
-- What problems it addresses in organizations
-- High-level capabilities (no deep details)
+### Why EMP?
+* **Effortless Execution:** Reduces manual labor by streamlining repetitive workflows.
+* **System-Driven Accountability:** Enforces performance and ownership through the platform, eliminating the need for constant micromanagement.
+* **Scalable Outcomes:** Focuses on clear, measurable results that allow the business to grow without increasing operational complexity.
 
 ### 2. Why EMP Exists
 Explain:
