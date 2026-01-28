@@ -43,9 +43,9 @@ Explain how each group benefits from EMP.
 
 
 
-# 🔗 Quick Links to Key Pages
+## 🔗 Quick Links to Key Pages
 
-# EMP Wiki – FAQ, Philosophy, Roles & Architecture (Aligned)
+## EMP Wiki – FAQ, Philosophy, Roles & Architecture (Aligned)
 
 > **Navigation:** Tap any link below to jump to the full page.
 >
