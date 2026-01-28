@@ -1,51 +1,100 @@
-# Overview: EMP (Enterprise Management Portal)
+You are a senior technical documentation writer and product architect.
 
-EMP hocche ekta modern management platform jeta organization-er operational efficiency baranor jonno design kora hoyeche. Eta bibhinno workflow automate kore ebong real-time data analytics-er maddhome decision making-ke shohoj kore.
+Create the HOME / OVERVIEW page for a GitHub Wiki titled:
 
-## Agent Voice Response (AVR) Integration
-Agent Voice Response (AVR) hocche EMP-r ekta key feature jeta AI-driven voice interaction-er maddhome traditional IVR system-ke replace kore. Eta caller-der kotha transcribe kore, LLM use kore response generate kore, ebong sheta punoray voice-e convert kore shonay.
+"EMP – Enterprise Management Platform"
 
-### Key Capabilities
-EMP-r moddhe AVR Docker-based deployment support kore, ja niche dewa technology-gulo integrate korte pare:
-* **ASR (Automatic Speech Recognition):** Google, Deepgram, Vosk.
-* **LLM (Large Language Model):** OpenAI, Anthropic, Ollama (Local).
-* **TTS (Text-to-Speech):** Kokoro TTS, CoquiTTS.
+The page must be structured, concise, and professional, following the style and clarity of modern enterprise technical wikis (similar to Agent Voice Response (AVR) Wiki).
 
 ---
 
-## Architecture Overview
-EMP-r architecture emon bhabe toiri kora hoyeche jeta cloud ebong local/open-source provider-er shathe flexible bhabe kaj korte pare.
-
-### Intelligent Audio Handling
-1.  **Voice Activity Detection (VAD):** User jokhon kotha bole, agent sheta bujhte pare ebong smoothly interrupt kora jay.
-2.  **Noise Handling:** Background noise manage kore natural conversation environment toiri kore.
-3.  **STS (Speech-to-Speech):** Khub kom somoye direct voice interaction nishchit kore.
-
----
-
-## Page Contents (Navigation)
-
-* **Getting Started**
-    * [How EMP Works](#)
-    * [Recommended Infrastructure](#)
-    * [Release Notes](#)
-* **Setup & Configuration**
-    * [External Asterisk PBX Integration](#)
-    * [Running Local AI Providers](#)
-    * [Administration Panel Guide](#)
-* **Developer Guide**
-    * [Understanding Core Logic](#)
-    * [Function Calls & API](#)
-    * [Custom STS Implementation](#)
+## Page Purpose
+This page is the entry point of the EMP Wiki.
+It should help readers quickly understand:
+- What EMP is
+- Why it exists
+- Its core principles
+- Who it is for
+- Where to go next
 
 ---
 
-## Examples of Supported Providers
-| Category | Provider Name |
-| :--- | :--- |
-| **Cloud Services** | Google, OpenAI, Anthropic |
-| **Local/Open-source** | Vosk ASR, Kokoro TTS, Ollama LLM |
+## Required Sections (Mandatory Order)
+
+### 1. EMP – Enterprise Management Platform (Overview)
+- Brief definition of EMP
+- What kind of platform it is (enterprise, internal, operational)
+- What problems it addresses in organizations
+- High-level capabilities (no deep details)
+
+### 2. Why EMP Exists
+Explain:
+- Common organizational challenges (manual processes, siloed systems, lack of visibility)
+- Limitations of traditional HR / management tools
+- How EMP simplifies, centralizes, and automates operations
+- Business value and operational impact
+
+Use bullet points where appropriate.
+
+### 3. Core Principles of EMP
+Describe EMP’s guiding philosophy, such as:
+- Clarity before complexity
+- Process-driven design
+- Role-based responsibility
+- Transparency and traceability
+- Scalability and flexibility
+- Security by default
+
+Each principle should have a short explanation.
+
+### 4. Target Audience
+Clearly define who EMP is built for:
+- Employees
+- HR Teams
+- Managers / Team Leads
+- Administrators
+- Executive / Management
+
+Explain how each group benefits from EMP.
+
+### 5. Quick Links to Key Pages
+Provide a short navigation-style list linking to major wiki sections, such as:
+- Getting Started
+- System Architecture
+- Core Modules
+- HR & Payroll
+- Workflow & Approvals
+- Administration Panel
+- Deployment Guide
+- API & Integrations
+
+Use clean bullet formatting suitable for GitHub Wiki.
+
+### 6. Visual / Optional Section
+Add an optional section describing:
+- High-level system flow (Employee → Manager → Admin)
+- Conceptual architecture overview
+- Suggested diagrams or flow visuals (text description only)
+- Icons or section dividers (descriptive, not actual images)
+
+This section should remain optional and informational.
 
 ---
 
-> **Note:** Last edited by Administrator on 01/28/2026. For further assistance, visit the [Discussion](#) tab.
+## Writing Style Rules
+- Clear, simple, professional English
+- No marketing or sales language
+- Documentation-focused tone
+- Short paragraphs
+- Bullet points preferred
+- Enterprise-ready wording
+
+---
+
+## Output Requirements
+- Markdown (.md)
+- GitHub Wiki compatible
+- Clean headings and spacing
+- Ready to paste as `Home.md` or `Overview.md`
+
+Generate the full page content now.
