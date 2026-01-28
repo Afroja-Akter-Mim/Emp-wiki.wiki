@@ -1,39 +1,46 @@
-**Core Philosophy of EMP**
+# Core Philosophy of EMP
 
-**The core philosophy and purpose of EMP:**
+The EMP platform is designed to **centralize work, improve transparency, and boost team productivity**. Below is a summary of its purpose, principles, and philosophy.
 
-**1️⃣ Purpose / WHY**
+---
 
-EMP was created to track team tasks, attendance, and planning in a single platform.
+## <details><summary>1️⃣ Purpose / WHY</summary>
 
-Goal: Reduce complexity, eliminate fragmented information, and improve team productivity.
+- **Goal:** Track tasks, attendance, and team planning in a single platform.  
+- **Objective:** Reduce complexity, eliminate fragmented information, and improve overall productivity.  
+- **Target Users:** Managers, team members, organizations, and developers who prioritize efficiency and transparency.
 
-Target users: Managers, teams, organizations, and developers who value productivity and transparency.
+</details>
 
-**2️⃣ Core Principles**
+---
 
-Simple & Intuitive: Easy-to-use interface for fast adoption.
+## <details><summary>2️⃣ Core Principles</summary>
 
-Transparent: All activities and data are clearly visible.
+- **Simple & Intuitive:** Easy-to-use interface for fast adoption.  
+- **Transparent:** All activities and data are clearly visible to authorized users.  
+- **Flexible & Extensible:** Customizable modules to suit team or organizational needs.  
+- **Self-Hostable:** Full control over your data (Open Source version).  
+- **Integrated Workflow:** Combines attendance, tasks, and planning in one platform.
 
-Flexible & Extensible: Can be customized or extended to meet team or organizational needs.
+</details>
 
-Self-hostable: Users retain full control over their data (Open Source).
+---
 
-Integrated Workflow: Attendance, tasks, and planning all in one place.
+## <details><summary>3️⃣ Design Philosophy</summary>
 
-**3️⃣ Design Philosophy**
+- **Minimal Friction:** Reduce clicks and tool switching for efficiency.  
+- **Visibility & Accountability:** Track actions and responsibilities across teams.  
+- **Ecosystem Thinking:** EMP is not just software—it’s part of a broader team and community ecosystem.
 
-Minimal friction: Fewer clicks and less tool switching.
+</details>
 
-Visibility & Accountability: Every action can be tracked.
+---
 
-Ecosystem Thinking: EMP is more than software—it’s a team and community ecosystem.
+## <details><summary>4️⃣ EMP Open Source Focus</summary>
 
-**4️⃣ EMP Open Source Focus**
+- Fully **modifiable and customizable**.  
+- Can be deployed on **user-owned servers**.  
+- Offers more **freedom and control** compared to EMP Cloud.  
+- Ideal for organizations that require **privacy, customization, and extensibility**.
 
-Fully modifiable and customizable.
-
-Can be deployed on user-owned servers.
-
-Provides more freedom and control compared to EMP Cloud.
+</details>
