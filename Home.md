@@ -1,38 +1,53 @@
- EMP Wiki Home
+ You are a senior technical documentation writer and product architect.
 
-## What is EMP?
-EMP (Employee Max Portal) is an internal workforce management system that centralizes attendance, leave, payroll, goals, reminders, and reports to reduce manual effort.
+Create the HOME / OVERVIEW page for a GitHub Wiki titled:
 
-## Why EMP Exists
-Most organizations struggle with scattered information, unclear responsibilities, and human follow-ups. EMP solves these by automating reminders, notifications, and record-keeping.
+"EMP – Enterprise Management Platform"
 
-## Target Users
-- Employees: track tasks, goals, leave, and attendance
-- Managers: oversee teams, approve requests
-- HR/Admin: configure policies, generate reports
+The page must be structured, concise, and professional, following the style and clarity of modern enterprise technical wikis (similar to Agent Voice Response (AVR) Wiki).
 
-## Core Principles
-- Systems should remember, humans shouldn’t
-- Visibility beats micromanagement
-- Policies drive actions automatically
+---
 
-## Features
-- Attendance & Leave
-- Payroll (Partial Payments)
-- Goals & To-Dos
-- Reminders & Notifications
-- Warnings & Reports
-- Cashbook
+## Page Purpose
+This page is the entry point of the EMP Wiki.
+It should help readers quickly understand:
+- What EMP is
+- Why it exists
+- Its core principles
+- Who it is for
+- Where to go next
 
-## Key Concepts
-- **Policy** – rules defining system behavior
-- **Observation** – system-recorded events
-- **Reminder** – system-triggered follow-ups
-- **Goal / To-Do / Tracker** – task tracking hierarchy
+---
 
-## Where to Go Next
-- [Getting Started](Getting_Started)
-- [Feature Documentation](Feature_Documentation)
-- [Roles & Permissions](Roles_&_Permissions)
-- [Developer & Architecture Guide](Developer_&_Architecture_Guide)
-- [FAQ & Troubleshooting](FAQ_&_Troubleshooting)![alt](url)
+## Required Sections (Mandatory Order)
+
+### 1. EMP – Enterprise Management Platform (Overview)
+- Brief definition of EMP
+- What kind of platform it is (enterprise, internal, operational)
+- What problems it addresses in organizations
+- High-level capabilities (no deep details)
+
+### 2. Why EMP Exists
+Explain:
+- Common organizational challenges (manual processes, siloed systems, lack of visibility)
+- Limitations of traditional HR / management tools
+- How EMP simplifies, centralizes, and automates operations
+- Business value and operational impact
+
+Use bullet points where appropriate.
+
+### 3. Core Principles of EMP
+Describe EMP’s guiding philosophy, such as:
+- Clarity before complexity
+- Process-driven design
+- Role-based responsibility
+- Transparency and traceability
+- Scalability and flexibility
+- Security by default
+
+Each principle should have a short explanation.
+
+### 4. Target Audience
+Clearly define who EMP is built for:
+- Employees
+- HR Tea
