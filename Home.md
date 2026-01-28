@@ -1,7 +1,7 @@
 
-**Employee Max Protal**
-# 
-Overview
+#**Employee Max Protal**
+
+# Overview
 ### 1. What is EMP 
 EMP is a self-hostable employee max protal that records work, time, attendance, and responsibilities in one structured platform, focusing on operational clarity over automation or surveillance.
 
