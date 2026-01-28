@@ -2,7 +2,7 @@
 
 **The core philosophy and purpose of EMP:**
 
-**1️⃣ Purpose / WHY****
+**1️⃣ Purpose / WHY**
 
 EMP was created to track team tasks, attendance, and planning in a single platform.
 
