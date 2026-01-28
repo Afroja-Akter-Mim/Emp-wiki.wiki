@@ -41,15 +41,4 @@ Roles define what users can access and do within EMP. Proper role management ens
 | HR            | Access own records | Access team records | Full HR data access |
 | Finance       | View own info | Approve transactions | Full finance control |
 
-</details>
 
----
-
-## <details><summary>Best Practices</summary>
-
-- Apply **least-privilege access**: users get only the permissions needed for their role  
-- Regularly review and update permissions to maintain security  
-- Use **pre-defined templates** for onboarding to ensure consistent access  
-- Document all custom roles and their permissions for transparency
-
-</details>
