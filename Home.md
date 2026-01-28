@@ -17,7 +17,6 @@ Explain:
 - How EMP simplifies, centralizes, and automates operations
 - Business value and operational impact
 
-Use bullet points where appropriate.
 
 ### 3. Core Principles of EMP
 Describe EMP’s guiding philosophy, such as:
@@ -28,7 +27,6 @@ Describe EMP’s guiding philosophy, such as:
 - Scalability and flexibility
 - Security by default
 
-Each principle should have a short explanation.
 
 ### 4. Target Audience
 Clearly define who EMP is built for:
@@ -38,14 +36,8 @@ Clearly define who EMP is built for:
 - Administrators
 - Executive / Management
 
-Explain how each group benefits from EMP.
 
-
-
-
-## 🔗 Quick Links to Key Pages
-
-## EMP Wiki – FAQ, Philosophy, Roles & Architecture (Aligned)
+### 🔗 Quick Links to Key Pages
 
 > **Navigation:** Tap any link below to jump to the full page.
 >
@@ -70,22 +62,3 @@ Add an optional section describing:
 
 This section should remain optional and informational.
 
----
-
-## Writing Style Rules
-- Clear, simple, professional English
-- No marketing or sales language
-- Documentation-focused tone
-- Short paragraphs
-- Bullet points preferred
-- Enterprise-ready wording
-
----
-
-## Output Requirements
-- Markdown (.md)
-- GitHub Wiki compatible
-- Clean headings and spacing
-- Ready to paste as `Home.md` or `Overview.md`
-
-Generate the full page content now.
