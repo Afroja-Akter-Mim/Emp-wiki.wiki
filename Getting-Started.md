@@ -1,9 +1,9 @@
-# Getting Started with EMP
+## Getting Started with EMP
 
 This guide helps **new users, managers, and admins** quickly start using EMP. It covers **login, dashboard navigation, task management, notifications, and admin setup** for smooth operations.
 
 ---
- # <details><summary>1️⃣ For Users – Step by Step</summary>
+ ## <details><summary>1️⃣ For Users – Step by Step</summary>
 
 ### 1.1 Log In
 - Go to the EMP portal URL.  
